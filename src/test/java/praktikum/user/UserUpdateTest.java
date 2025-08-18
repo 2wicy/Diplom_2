@@ -1,4 +1,4 @@
-package user;
+package praktikum.user;
 
 import io.qameta.allure.Step;
 import io.restassured.response.ValidatableResponse;
